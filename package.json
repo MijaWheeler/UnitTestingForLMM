@@ -1,0 +1,7 @@
+{
+  "name": "unit-testing-for-lmm",
+  "private": true,
+  "scripts": {
+    "test": "npm --prefix code-email-testing test"
+  }
+}
